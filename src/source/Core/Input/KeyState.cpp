@@ -162,7 +162,7 @@ bool IsKeyDown(int virtualKey)
     if (g_keyPressEdges[sc])
         return true;
     const bool* state = SDL_GetKeyboardState(nullptr);
-if (state != nullptr && state[sc])
+    if (state != nullptr && state[sc])
         return true;
     // Enter do teclado numerico (KP_ENTER) conta como Enter normal.
     if (virtualKey == VK_RETURN)
